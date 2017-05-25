@@ -7,10 +7,10 @@ MVVMLib brings the MVVM pattern to android.
 1. Add the lib as a reference.
 2. Ensure dataBinding is enabled. 
 
-    `android {`
-    `...`
-       dataBinding {`
+    android {
+    ...
+       dataBinding {
             enabled = true
         }
     ...
-    }`
+    }
